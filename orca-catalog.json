@@ -55,6 +55,42 @@
       ],
       "releases": [
         {
+          "version": "0.14.3",
+          "commit": "572a3a8991a9a486035a06d0187e908050f3d7eb",
+          "contentHash": "892edfb5cfd7a25de2858f64e5f68c1d75c7f15be5e39a82d6f4796b6dcba92a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Milestone",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Milestones"
+            },
+            {
+              "kind": "commands",
+              "name": "Milestone: Refresh"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "workspace:write",
+            "settings:own"
+          ]
+        },
+        {
           "version": "0.14.2",
           "commit": "a7954b04c3a2341882966e17fe5cc4d7139642fa",
           "contentHash": "fb9b0c7a5cefee35d88f6015fd379bbbf14c75ed2e3436271f5f1a2bcce1c4b1",
